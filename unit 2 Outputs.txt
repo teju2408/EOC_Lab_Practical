@@ -1,0 +1,42 @@
+Exp no : 2.1 Algorithm development for simple mathematical problems
+ 
+Case – I:
+
+Enter n: 4
+ Sum of first 4 natural numbers = 10
+ enter n:7
+ Factorial of 7 = 5040
+ enter n:12
+ 12 is Not Prime
+ Case – II:
+
+Enter n: 6
+ Sum of first 6 natural numbers = 21
+
+ enter n:6
+ Factorial of 6 = 720
+
+ enter n:13
+ 13 is Prime 
+
+
+Exp no : 2.2 Solving problems based on number systems and logics 
+
+Enter a decimal number: 12
+Binary : 0b1100
+Octal : 0o14
+Hexadecimal: 0xc
+Enter a binary number (e.g. 1011): 1101
+Decimal of 1101 = 13
+--- Boolean Logic ---
+Enter A (0/1): 1
+Enter B (0/1): 0
+A AND B = 0
+A OR B = 1
+NOT A = 0
+A XOR B = 1
+A B | A AND B
+0 0 | 0
+0 1 | 0
+1 0 | 0
+1 1 | 1 

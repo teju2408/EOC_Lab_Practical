@@ -1,0 +1,79 @@
+ EXPERIMENT NO. 1 Basic Python Programs on Input and Output
+
+Enter your name: Aravind
+Enter your age: 20
+Enter your height (m): 1.7
+Hello, Aravind
+You are 20 years old and 1.7 m tall.
+Next year you will be 21
+Type of age: <class 'int'>
+Age as string: 20 | repr: 20
+A-B-C >> end demo
+Enter two numbers separated by space: 10 25
+Sum of 10 and 25 is 35
+
+EXPERIMENT NO. 2: Python Programs on Operators
+
+Addition: 19
+Subtraction: 11
+Multiplication: 60
+Division: 3.75
+Floor Division: 3
+Modulus: 3
+Exponent: 50625
+a > b: True
+a == b: False
+(a > b) and (b > 0): True
+(a < b) or (b > 0): True
+not (a > b): False
+a & b: 4
+a | b: 15
+a ^ b: 11
+~a: -16
+a << 1: 30
+a >> 1: 7
+c += b -> 19
+c -= b -> 15
+c *= b -> 60
+c //= b -> 15
+list1 is list2: True
+list1 is list3: False
+3 in list1: True
+5 not in list1: True
+
+
+EXPERIMENT NO. 3 Python Programs on Loops
+
+Enter a number: 8
+8 x 1 = 8
+8 x 2 = 16
+8 x 3 = 24
+8 x 4 = 32
+8 x 5 = 40
+8 x 6 = 48
+8 x 7 = 56
+8 x 8 = 64
+8 x 9 = 72
+8 x 10 = 80
+Enter a number: 2726
+Sum of digits of 2726 is 17
+1. cat
+2. dog
+3. cow
+Finished listing all words
+*
+**
+***
+****
+10 8 6 4 2 
+
+EXPERIMENT NO. 4 Python Programs on Control Structures with its Types
+
+Enter marks: 88
+Grade: B
+Enter age: 20
+Do you have a valid ID? (y/n): y
+Eligible to vote
+Enter a number: 29
+29 is Odd
+1 2 3 4 6 7 8 

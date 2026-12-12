@@ -1,0 +1,101 @@
+ EXPERIMENT NO. 1 List Operations, Methods, Comprehension and Conversion
+
+Popped item: fig
+Sorted list: ['apple', 'banana', 'kiwi', 'mango', 'orange']
+Index of 'kiwi': 2
+Count of 'apple': 1
+Sliced (first two): ['apple', 'banana']
+Reversed copy: ['orange', 'mango', 'kiwi', 'banana', 'apple']
+In-place reverse: ['orange', 'mango', 'kiwi', 'banana', 'apple']
+Copy after clear(): [] | original unaffected: ['orange', 'mango', 'kiwi', 'banana', 'apple']
+Length: 5
+Min: 4 Max: 47 Sum: 97
+Sorted (descending): [47, 23, 15, 8, 4]
+Squares of evens: [4, 16, 36, 64, 100]
+As tuple: ('orange', 'mango', 'kiwi', 'banana', 'apple')
+As set: {'apple', 'orange', 'mango', 'kiwi', 'banana'}
+As dict (via zip): {'orange': 0, 'mango': 1, 'kiwi': 2, 'banana': 3, 'apple': 4}
+
+
+EXPERIMENT NO. 2 Tuple Operations, Methods and Conversion
+
+Tuple: (68, 74, 68, 91, 74, 68)
+First element: 68
+Last two (slice): (74, 68)
+Length: 6
+Min: 68 Max: 91 Sum: 443
+Sorted: [68, 68, 68, 74, 74, 91]
+Count of 68: 3
+Index of first 74: 1
+Concatenated: (68, 74, 68, 91, 74, 68, 100, 105)
+Repeated: (100, 105, 100, 105)
+a = 68 | b = 74 | rest = [68, 91, 74, 68]
+Aravind: 82, 91, 74
+As list: [68, 74, 68, 91, 74, 68]
+As set: {74, 91, 68}
+As dict: {0: 68, 1: 74, 2: 68, 3: 91, 4: 74, 5: 68}
+
+EXPERIMENT NO. 3 Set Operations, Methods and Conversion
+
+
+Set A: {'SQL', 'Python', 'C', 'C++'}
+Union: {'Python', 'R', 'SQL', 'C', 'C++'}
+Intersection: {'SQL', 'Python'}
+Difference (A-B): {'C', 'C++'}
+Symmetric difference: {'R', 'C', 'C++'}
+A subset of A|B? True
+A superset of {'SQL'}? True
+A disjoint with {'Ruby'}? True
+Copy after intersection_update: {'SQL', 'Python'}
+Popped element: SQL | Set A now: {'Python', 'C', 'C++'}
+Length of Set A: 3
+As list: ['Python', 'C', 'C++']
+As tuple: ('Python', 'C', 'C++')
+
+EXPERIMENT NO. 4 Dictionary Operations, Methods and Key Handling
+
+Keys: ['Aravind', 'Divya', 'Karthik']
+Values: [82, 91, 74]
+Items: [('Aravind', 82), ('Divya', 91), ('Karthik', 74)]
+Length: 3
+Marks of Meena (default 0): 0
+Enter a name to look up: Divya
+Divya scored 91
+Updated dictionary: {'Aravind': 82, 'Divya': 91, 'Karthik': 78, 'Meena': 88, 'Ravi': 65}
+After setdefault: {'Aravind': 82, 'Divya': 91, 'Karthik': 78, 'Meena': 88, 'Ravi': 65, 'Anu': 70}
+Popped 'Ravi': 65 | Popped last item: ('Anu', 70)
+Copy: {'Aravind': 82, 'Divya': 91, 'Karthik': 78, 'Meena': 88}
+fromkeys: {'Sam': 0, 'Lee': 0}
+Grade status: {'Aravind': 'Pass', 'Divya': 'Pass', 'Karthik': 'Pass', 'Meena': 'Pass'}
+
+EXPERIMENT NO. 5 String Functions, Anagram/Substring Checks and Regular Expressions
+
+
+Upper: ESSENTIALS OF COMPUTING
+Lower: essentials of computing
+Title: Essentials Of Computing
+Capitalize: Essentials of computing
+Swapcase: eSSENTIALS OF cOMPUTING
+Word count: 3
+Joined with '-': Essentials-of-Computing
+Replaced: Essentials of Programming
+Find 'of': 11
+Index of 'of': 11
+Count of 's': 3
+Starts with 'Essentials'? True
+Ends with 'ing'? True
+Formatted: Python has 6 letters
+Zero-filled: 007
+Centered: ****hi****
+Left justified: hi--------|
+Right justified: --------hi
+isalpha 'Hello': True
+isdigit '101': True
+isalnum 'CS101': True
+isspace ' ': True
+'listen' and 'silent' anagram? True
+Contains 'data'? True
+Match at start: Roll
+Matched roll no: 21CS045
+Digits masked: Roll No: **CS***, Marks: **
+All numbers found: ['21', '045', '87']

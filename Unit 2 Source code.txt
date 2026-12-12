@@ -1,0 +1,49 @@
+Exp no : 2.1 Algorithm development for simple mathematical problems 
+
+#Sum of first n natural numbers
+n = int(input("Enter n: "))
+s = 0
+for i in range(1, n + 1):
+ s += i
+print("Sum of first", n, "natural numbers =", s)
+# Factorial
+n=int(input("enter n:"))
+fact = 1
+for i in range(1, n + 1):
+ fact *= i
+print("Factorial of", n, "=", fact)
+# Prime check
+n=int(input("enter n:"))
+if n <= 1:
+ print(n, "is Not Prime")
+else:
+ is_prime = True
+ i = 2
+ while i * i <= n:
+ if n % i == 0:
+ is_prime = False
+ break
+ i += 1
+ print(n, "is Prime" if is_prime else "is Not Prime")
+
+Exp no : 2.2 Solving problems based on number systems and logics 
+
+# Number systems and Boolean logics
+d = int(input("Enter a decimal number: "))
+print("Binary :", bin(d))
+print("Octal :", oct(d))
+print("Hexadecimal:", hex(d))
+b = input("Enter a binary number (e.g. 1011): ")
+print("Decimal of", b, "=", int(b, 2))
+print("\n--- Boolean Logic ---")
+a = int(input("Enter A (0/1): "))
+c = int(input("Enter B (0/1): "))
+print("A AND B =", a & c)
+print("A OR B =", a | c)
+print("NOT A =", 0 if a else 1)
+print("A XOR B =", a ^ c)
+# Truth table for AND print("\nTruth Table - AND")
+print("A B | A AND B")
+for A in (0, 1):
+ for B in (0, 1):
+ print(A, B, "|", A & B) 

@@ -1,0 +1,168 @@
+ EXPERIMENT NO. 1 List Operations, Methods, Comprehension and Conversion
+
+# List operations, methods, comprehension, conversion
+fruits = ["mango", "apple", "grape"]
+fruits.append("kiwi")
+fruits.insert(1, "banana")
+fruits.extend(["orange", "fig"])
+fruits.remove("grape")
+popped = fruits.pop()
+print("Popped item:", popped)
+fruits.sort()
+print("Sorted list:", fruits)
+print("Index of 'kiwi':", fruits.index("kiwi"))
+print("Count of 'apple':", fruits.count("apple"))
+print("Sliced (first two):", fruits[0:2])
+print("Reversed copy:", list(reversed(fruits)))
+fruits.reverse()
+print("In-place reverse:", fruits)
+fruits_copy = fruits.copy()
+fruits_copy.clear()
+print("Copy after clear():", fruits_copy, "| original unaffected:", fruits)
+print("Length:", len(fruits))
+numbers = [23, 8, 47, 15, 4]
+print("Min:", min(numbers), "Max:", max(numbers), "Sum:", sum(numbers))
+print("Sorted (descending):", sorted(numbers, reverse=True))
+# List comprehension - squares of even numbers 1-10
+squares = [n * n for n in range(1, 11) if n % 2 == 0]
+print("Squares of evens:", squares)
+# Conversion to other data structures
+print("As tuple:", tuple(fruits))
+print("As set:", set(fruits))
+print("As dict (via zip):", dict(zip(fruits, range(len(fruits)))))
+ 
+EXPERIMENT NO. 2 Tuple Operations, Methods and Conversion
+
+# Tuple operations, methods and conversion
+marks = (68, 74, 68, 91, 74, 68)
+print("Tuple:", marks)
+print("First element:", marks[0])
+print("Last two (slice):", marks[-2:])
+print("Length:", len(marks))
+print("Min:", min(marks), "Max:", max(marks), "Sum:", sum(marks))
+print("Sorted:", sorted(marks))
+print("Count of 68:", marks.count(68))
+print("Index of first 74:", marks.index(74))
+# Concatenation and repetition
+extra = (100, 105)
+print("Concatenated:", marks + extra)
+print("Repeated:", extra * 2)
+# Tuple unpacking (including a nested tuple)
+a, b, *rest = marks
+print("a =", a, "| b =", b, "| rest =", rest)
+student = ("Aravind", (82, 91, 74))
+name, (m1, m2, m3) = student
+print(f"{name}: {m1}, {m2}, {m3}")
+# Tuples are immutable - the next line would raise TypeError
+# marks[0] = 100
+# Conversion to other data structures
+print("As list:", list(marks))
+print("As set:", set(marks))
+print("As dict:", dict(enumerate(marks)))
+
+
+EXPERIMENT NO. 3 Set Operations, Methods and Conversion
+
+# Set operations, methods and conversion
+branch_a = {"C", "Python", "Java"}
+branch_a.add("SQL")
+branch_a.update(["C++", "Python"])
+branch_a.discard("Java")
+print("Set A:", branch_a)
+branch_b = {"Python", "SQL", "R"}
+print("Union:", branch_a | branch_b)
+print("Intersection:", branch_a & branch_b)
+print("Difference (A-B):", branch_a - branch_b)
+print("Symmetric difference:", branch_a ^ branch_b)
+print("A subset of A|B?", branch_a.issubset(branch_a | branch_b))
+print("A superset of {'SQL'}?", branch_a.issuperset({"SQL"}))
+print("A disjoint with {'Ruby'}?", branch_a.isdisjoint({"Ruby"}))
+branch_c = branch_a.copy()
+branch_c.intersection_update(branch_b)
+print("Copy after intersection_update:", branch_c)
+removed = branch_a.pop()
+print("Popped element:", removed, "| Set A now:", branch_a)
+print("Length of Set A:", len(branch_a))
+# Conversion to other data structures
+print("As list:", list(branch_a))
+print("As tuple:", tuple(branch_a))
+
+
+EXPERIMENT NO. 4 Dictionary Operations, Methods and Key Handling
+
+# Dictionary operations, methods and key handling
+marks = {"Aravind": 82, "Divya": 91, "Karthik": 74}
+print("Keys:", list(marks.keys()))
+print("Values:", list(marks.values()))
+print("Items:", list(marks.items()))
+print("Length:", len(marks))
+print("Marks of Meena (default 0):", marks.get("Meena", 0))
+# Check if a given key exists
+name = input("Enter a name to look up: ")
+if name in marks:
+ print(f"{name} scored {marks[name]}")
+else:
+ print(f"{name} not found in dictionary")
+# Add / update key-value pairs
+marks["Meena"] = 88
+marks.update({"Karthik": 78, "Ravi": 65})
+print("Updated dictionary:", marks)
+# setdefault - adds a key only if it is absent
+marks.setdefault("Divya", 0)
+marks.setdefault("Anu", 70)
+print("After setdefault:", marks)
+# pop() and popitem()
+removed_value = marks.pop("Ravi")
+last_item = marks.popitem()
+print("Popped 'Ravi':", removed_value, "| Popped last item:", last_item)
+# copy() and fromkeys()
+marks_copy = marks.copy()
+defaults = dict.fromkeys(["Sam", "Lee"], 0)
+print("Copy:", marks_copy)
+print("fromkeys:", defaults)
+# Dictionary comprehension
+grade_status = {k: ("Pass" if v >= 60 else "Fail") for k, v in marks.items()}
+print("Grade status:", grade_status)
+
+
+EXPERIMENT NO. 5 String Functions, Anagram/Substring Checks and Regular Expressions
+
+
+import re
+text = " Essentials of Computing "
+print("Upper:", text.strip().upper())
+print("Lower:", text.strip().lower())
+print("Title:", text.strip().title())
+print("Capitalize:", text.strip().capitalize())
+print("Swapcase:", text.strip().swapcase())
+print("Word count:", len(text.split()))
+print("Joined with '-':", "-".join(text.split()))
+print("Replaced:", text.strip().replace("Computing", "Programming"))
+print("Find 'of':", text.strip().find("of"))
+print("Index of 'of':", text.strip().index("of"))
+print("Count of 's':", text.strip().count("s"))
+print("Starts with 'Essentials'?", text.strip().startswith("Essentials"))
+print("Ends with 'ing'?", text.strip().endswith("ing"))
+print("Formatted:", "{} has {} letters".format("Python", len("Python")))
+print("Zero-filled:", "7".zfill(3))
+print("Centered:", "hi".center(10, "*"))
+print("Left justified:", "hi".ljust(10, "-") + "|")
+print("Right justified:", "hi".rjust(10, "-"))
+print("isalpha 'Hello':", "Hello".isalpha())
+print("isdigit '101':", "101".isdigit())
+print("isalnum 'CS101':", "CS101".isalnum())
+print("isspace ' ':", " ".isspace())
+# Anagram check
+w1, w2 = "listen", "silent"
+is_anagram = sorted(w1) == sorted(w2)
+print(f"'{w1}' and '{w2}' anagram? {is_anagram}")
+# Substring check
+sentence = "Python makes data structures easy"
+print("Contains 'data'?", "data" in sentence)
+# Regular expressions - match, search, sub, findall
+record = "Roll No: 21CS045, Marks: 87"
+print("Match at start:", re.match(r"Roll", record).group())
+match = re.search(r"\d+CS\d+", record)
+print("Matched roll no:", match.group())
+print("Digits masked:", re.sub(r"\d", "*", record))
+print("All numbers found:", re.findall(r"\d+", record))

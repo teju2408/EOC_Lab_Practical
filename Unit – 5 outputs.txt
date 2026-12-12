@@ -1,0 +1,92 @@
+Unit – 5
+Exp no : 5.1 Python program on built-in functions & user defined functions. 
+
+Output:
+Length: 5
+Maximum: 50
+Minimum: 10
+Sum: 150
+Sorted: [10, 20, 30, 40, 50]
+Data Type: <class 'list'>
+Absolute Value: 25
+Power: 8
+Rounded Value: 12.57
+Welcome to Python Programming
+Addition: 30
+Multiplication: 20
+Name: Ravi
+Course: CSE
+Name: Divya
+Course: ECE
+Name: Arun
+Age: 20
+Name: Priya
+Age: 21
+Addition: 30
+Subtraction: 10
+Multiplication: 200
+Total: 30
+Total: 100
+Factorial: 120
+
+
+Exp no : 5.2 Python program on lambda and recursion
+
+Output:
+square(6) = 36
+ add(4,5) = 9
+ Squares via map: [1, 4, 9, 16, 25, 36]
+ Evens via filter: [2, 4, 6]
+ Enter n: 5
+ Factorial: 120
+ Fibonacci series: [0, 1, 1, 2, 3] 
+
+Exp no : 5.3 Python program to perform linear search and binary search 
+
+Case 1:
+
+Enter list elements: 23 12 14 15 67
+ Enter element to search: 14
+ Element found at position 3
+ ********Binary Search Starts here*****
+ Enter sorted list elements: 2 5 10 15 20 22 23
+ Enter element to search: 15
+ Element found at position 4
+Case 2:
+Enter list elements: 23 12 14 15 67
+Enter element to search: 78
+Element not found
+********Binary Search Starts here*****
+Enter sorted list elements: 2 5 10 15 20 22 23
+Enter element to search: 24
+Element not found
+
+Exp no : 5.4 Python program to implement BFS traversal
+
+Output:
+Case 1:
+Adjacency List: {'A': ['B', 'C'], 'B': ['A', 'D', 'E'], 'C': ['A', 'F'], 'D': ['B'], 'E': ['B', 'F'], 'F':
+['C', 'E']}
+Enter start node (A-F): B
+BFS Traversal: B -> A -> D -> E -> C -> F
+Case 2:
+Adjacency List: {'A': ['B', 'C'], 'B': ['A', 'D', 'E'], 'C': ['A', 'F'], 'D': ['B'], 'E': ['B', 'F'], 'F':
+['C', 'E']}
+Enter start node (A-F): a
+BFS Traversal: A -> B -> C -> D -> E -> F
+
+
+Exp no : 5.5 Python program to implement DFS traversal
+
+
+Output:
+Case 1:
+Adjacency List: {'A': ['B', 'C'], 'B': ['A', 'D', 'E'], 'C': ['A', 'F'], 'D': ['B'], 'E': ['B', 'F'], 'F':
+['C', 'E']}
+Enter start node (A-F): b
+DFS Traversal: B -> A -> C -> F -> E -> D
+Case 2:
+Adjacency List: {'A': ['B', 'C'], 'B': ['A', 'D', 'E'], 'C': ['A', 'F'], 'D': ['B'], 'E': ['B', 'F'], 'F':
+['C', 'E']}
+Enter start node (A-F): a
+DFS Traversal: A -> B -> D -> E -> F -> C

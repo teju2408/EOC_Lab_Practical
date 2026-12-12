@@ -1,0 +1,181 @@
+Unit – 5
+Exp no : 5.1 Python program on built-in functions & user defined functions. 
+
+# 1. BUILT-IN FUNCTIONS
+numbers = [10, 20, 30, 40, 50]
+# len() - Returns the number of elements
+print("Length:", len(numbers))
+# max() - Returns the largest element
+print("Maximum:", max(numbers))
+# min() - Returns the smallest element
+print("Minimum:", min(numbers))
+# sum() - Returns the sum of elements
+print("Sum:", sum(numbers))
+# sorted() - Sorts the elements
+print("Sorted:", sorted([40, 10, 50, 20, 30]))
+# type() - Returns the data type
+print("Data Type:", type(numbers))
+# abs() - Returns the absolute value
+print("Absolute Value:", abs(-25))
+# pow() - Returns power of a number
+print("Power:", pow(2, 3))
+# round() - Rounds a decimal number
+print("Rounded Value:", round(12.567, 2))
+# 2. USER-DEFINED FUNCTIONS
+# Function without parameters and return value
+def greet():
+ print("Welcome to Python Programming")
+greet()
+# 3. FUNCTION WITH PARAMETERS
+def add(a, b):
+ print("Addition:", a + b)
+add(10, 20)
+# 4. FUNCTION WITH RETURN VALUE
+def multiply(a, b):
+ return a * b
+result = multiply(5, 4)
+print("Multiplication:", result)
+# 5. FUNCTION WITH DEFAULT ARGUMENTS
+def student(name, course="CSE"):
+ print("Name:", name)
+ print("Course:", course)
+student("Ravi")
+student("Divya", "ECE")
+# 6. POSITIONAL ARGUMENTS
+def display(name, age):
+ print("Name:", name)
+ print("Age:", age)
+display("Arun", 20)
+# 7. KEYWORD ARGUMENTS
+display(age=21, name="Priya")
+# 8. FUNCTION WITH MULTIPLE RETURN VALUES
+def calculate(a, b):
+ addition = a + b
+ subtraction = a - b
+ multiplication = a * b
+ return addition, subtraction, multiplication
+x, y, z = calculate(20, 10)
+print("Addition:", x)
+print("Subtraction:", y)
+print("Multiplication:", z)
+# 9. FUNCTION WITH VARIABLE NUMBER OF ARGUMENTS
+def total(*numbers):
+ print("Total:", sum(numbers))
+total(10, 20)
+total(10, 20, 30, 40)
+# 10. RECURSIVE FUNCTION
+def factorial(n):
+ if n == 0 or n == 1:
+ return 1
+ else:
+ return n * factorial(n - 1)
+print("Factorial:", factorial(5))
+
+Exp no : 5.2 Python program on lambda and recursion 
+
+# Lambda
+ square = lambda x: x * x
+ add = lambda a, b: a + b
+ print("square(6) =", square(6))
+ print("add(4,5) =", add(4, 5))
+
+ nums = [1, 2, 3, 4, 5, 6]
+ print("Squares via map:", list(map(lambda x: x * x, nums)))
+ print("Evens via filter:", list(filter(lambda x: x % 2 == 0, nums)))
+# Recursion
+ def factorial(n):
+ if n <= 1:
+ return 1
+ return n * factorial(n - 1)
+ def fibonacci(n):
+ if n <= 1:
+ return n
+ return fibonacci(n - 1) + fibonacci(n - 2)
+ n = int(input("Enter n: "))
+ print("Factorial:", factorial(n))
+ print("Fibonacci series:", [fibonacci(i) for i in range(n)]) 
+
+Exp no : 5.3 Python program to perform linear search and binary search 
+
+# Linear Search
+a = list(map(int, input("Enter list elements: ").split()))
+ key = int(input("Enter element to search: "))
+ for i in range(len(a)):
+ if a[i] == key:
+ print("Element found at position", i + 1)
+ break
+ else:
+ print("Element not found")
+# Binary Search
+print("********Binary Search Starts here*****")
+ a = list(map(int, input("Enter sorted list elements: ").split()))
+ key = int(input("Enter element to search: "))
+ low = 0
+ high = len(a) - 1
+ while low <= high:
+ mid = (low + high) // 2
+ if a[mid] == key:
+ print("Element found at position", mid + 1)
+ break
+ elif a[mid] < key:
+ low = mid + 1
+ else:
+ high = mid - 1
+ else:
+ print("Element not found") 
+
+Exp no : 5.4 Python program to implement BFS traversal
+
+from collections import deque
+def bfs(graph, start):
+ visited = set()
+ order = []
+ q = deque([start])
+ visited.add(start)
+ while q:
+ u = q.popleft()
+ order.append(u)
+ for v in graph[u]:
+ if v not in visited:
+ visited.add(v)
+ q.append(v)
+ return order
+# Sample undirected graph
+graph = {
+ "A": ["B", "C"],
+ "B": ["A", "D", "E"],
+ "C": ["A", "F"],
+ "D": ["B"],
+ "E": ["B", "F"],
+ "F": ["C", "E"],
+}
+print("Adjacency List:", graph)
+start = input("Enter start node (A-F): ").strip().upper()
+print("BFS Traversal:", " -> ".join(bfs(graph, start))) 
+
+Exp no : 5.5 Python program to implement DFS traversal
+
+# Depth First Search (DFS)
+def dfs(graph, start):
+ visited = set()
+ order = []
+ def search(node):
+ visited.add(node)
+ order.append(node)
+ for v in graph[node]:
+ if v not in visited:
+ search(v)
+ search(start)
+ return order
+# Sample undirected graph
+graph = {
+ "A": ["B", "C"],
+ "B": ["A", "D", "E"],
+ "C": ["A", "F"],
+ "D": ["B"],
+ "E": ["B", "F"],
+ "F": ["C", "E"],
+}
+print("Adjacency List:", graph)
+start = input("Enter start node (A-F): ").strip().upper()
+print("DFS Traversal:", " -> ".join(dfs(graph, start))) 
